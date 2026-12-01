@@ -1,5 +1,12 @@
 # Workshop lab
 
+## Import into IntelliJ IDEA
+
+Open the folder containing `pom.xml` as a Maven project and select JDK 21.
+Under **Settings → Build, Execution, Deployment → Build Tools → Maven**, set
+**Maven home path** to **Use Maven wrapper** (Maven 3.9.11), then reload all
+Maven projects.
+
 ## Run with PostgreSQL
 
 With a JDK (17 or newer) and Docker running, execute:
